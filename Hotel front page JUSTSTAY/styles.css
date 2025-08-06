@@ -1,0 +1,80 @@
+body{
+    background-image: url(19257.jpg);
+    background-size: cover;
+    margin: 0;
+    padding: 0;
+    background-repeat: no-repeat;
+}
+
+
+#first{
+   margin-top:  20px;
+   margin-left: 30px;
+   font-size: 1.5rem;
+   font-weight: bold;
+   color: aliceblue;
+}
+   #nav {
+     padding: 0px; 
+     margin-bottom: 0px;
+     letter-spacing: 1px;
+    }
+
+    #nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;               /* Make nav items in a row */
+      justify-content: center;     /* Center them horizontally */
+      gap: 20px;                   /* Space between items */
+    }
+
+    #nav ul li  {
+      color: white;
+      text-decoration: none;
+      
+    }
+
+.logout{
+    margin-left: 90%;
+    position: relative; top: -30px;
+    color: aliceblue;
+}
+.content{
+    margin-top: 10%;
+    color: aliceblue;
+    font-size: 1.5rem;
+    margin-left: 30px;
+    font-family: serif;
+}
+#para{
+    font-size: 1rem;
+    margin-right: 30%;
+}
+.buttons{
+    margin-left: 30px;
+    color: aliceblue;
+    padding: 10px;
+}
+.btnprimary{
+    border: 0.1px solid;
+    border-radius: 5px;
+    border-color: aliceblue;
+    color: aliceblue;
+    font-weight: bold;
+    background-color: orange;
+    border-radius: 20px;
+    padding: 10px;
+
+}
+.btntwo{
+    border: 0.1px solid;
+    border-radius: 5px;
+    background: none;
+    border-color: aliceblue;
+    color: rgb(253, 250, 250);
+    font-weight: bold;
+    border-radius: 20px;
+    padding: 10px;
+
+}
